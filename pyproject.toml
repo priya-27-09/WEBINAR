@@ -1,0 +1,11 @@
+[project]
+name = "web"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.140.0",
+    "numpy>=2.5.1",
+    "pandas>=3.0.5",
+]
